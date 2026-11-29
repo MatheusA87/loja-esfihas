@@ -1,56 +1,62 @@
-# Welcome to your Expo app 👋
+# Loja-Esfihas
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Descrição
 
-## Get started
+O projeto consiste em um app feito no VS Code com tecnologias como Expo, TypeScript, Git etc., com o tema de um delivery de esfihas.
 
-1. Install dependencies
+## Objetivo
 
-   ```bash
-   npm install
-   ```
+Facilitar o pedido de esfihas de forma simples e fácil pelo app. Ele resolve problemas de cardápio em papel, mostrando produtos e valor final em uma única tela.
 
-2. Start the app
+## Tecnologias utilizadas
 
-   ```bash
-   npx expo start
-   ```
+O projeto foi feito com:
 
-In the output, you'll find options to open the app in a
+- React Native
+- Expo
+- TypeScript
+- NativeWind
+- Git
+- GitHub
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Funcionalidades
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- ✓ Visualização de produtos com foto, nome e preço
+- ✓ Filtro por categoria (Esfiha e Bebida)
+- ✓ Busca de produtos por nome
+- ✓ Adição ao carrinho
+- ✓ Remoção de produtos do carrinho
+- ✓ Contagem de itens no botão do carrinho
+- ✓ Cálculo do valor total
+- ✓ Finalização do pedido com mensagem de confirmação
 
-## Get a fresh project
+## Estrutura do projeto
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+loja-esfihas/
+├── assets/
+│   └── images/
+├── src/
+│   ├── app/
+│   │   ├── _layout.tsx
+│   │   └── index.tsx
+│   ├── components/
+│   │   └── foodcard.tsx
+│   ├── constants/
+│   │   └── foods.ts
+│   └── global.css
+├── babel.config.js
+├── metro.config.js
+├── tailwind.config.js
+└── package.json
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Como executar
 
-### Other setup steps
+1. Instale as dependências com `npm install`.
+2. Inicie o Expo com `npx expo start`.
+3. Leia o código QR no terminal. O computador e o celular precisam estar na mesma rede Wi-Fi.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Desenvolvedor
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Matheus Augusto Silva Santos
